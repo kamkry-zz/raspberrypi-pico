@@ -174,7 +174,7 @@ address `0x40058000` is the RP2350 USB PLL), see `lib/supervisor.py`.
 App code updates come from the central OTA registry in krysdom-api
 `iot-registry` (`http://iot-registry.k3s/ota/v1`, app `pico-epaper-dashboard`);
 design: `openspec/changes/ota-app-updates/` here and
-`openspec/changes/iot-registry-ota/` in krysdom-api. MicroPython itself still
+`openspec/changes/archive/2026-11-26-iot-registry-ota/` in krysdom-api. MicroPython itself still
 updates over USB (`firmware/flash.sh`).
 
 - **Publish = deploy** (every board installs it automatically; only when asked):

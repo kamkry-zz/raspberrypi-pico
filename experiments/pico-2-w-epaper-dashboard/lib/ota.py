@@ -2,7 +2,7 @@
 
 Frozen and never shipped over the air (like ``otaboot``), so a bad bundle can
 never break the updater. Protocol: krysdom-api
-``openspec/changes/iot-registry-ota``; device side: this experiment's
+``openspec/changes/archive/2026-11-26-iot-registry-ota``; device side: this experiment's
 ``openspec/changes/ota-app-updates``.
 
 :func:`check` (called after an hourly refresh, Wi-Fi up):
